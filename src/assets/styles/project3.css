@@ -1,0 +1,277 @@
+/* ==========================================================================
+   Project3.vue Styles (Drink Recipe Manager - Teal Theme)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. BASE & ANIMATIONS
+   ========================================================================== */
+.project-page {
+  animation: fadeIn 0.5s ease-out;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   2. PROJECT HEADER
+   ========================================================================== */
+.project-header {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  margin-bottom: var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.project-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent-teal);
+}
+
+.project-main-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.project-main-title::before {
+  content: '🍹';
+  font-size: 1.5rem;
+}
+
+/* ==========================================================================
+   3. PROJECT SECTIONS
+   ========================================================================== */
+.project-section {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-lg);
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--space-lg);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.section-heading::before {
+  content: '>';
+  color: var(--accent-teal);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+}
+
+.section-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ==========================================================================
+   4. LEARNING LIST
+   ========================================================================== */
+.learning-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.learning-list li {
+  font-size: 0.925rem;
+  color: var(--text-secondary);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent-teal);
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.learning-list li::before {
+  content: "✓";
+  color: var(--accent-teal);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.learning-list li:hover {
+  background: var(--bg-card);
+  border-left-color: var(--accent-blue);
+  transform: translateX(4px);
+}
+
+/* Color Variations */
+.learning-list li:nth-child(odd) { border-left-color: var(--accent-teal); }
+.learning-list li:nth-child(even) { border-left-color: var(--accent-purple); }
+
+/* ==========================================================================
+   5. SCREENSHOTS
+   ========================================================================== */
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-md);
+}
+
+.screenshot-item {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  border: 1px solid var(--border-default);
+  transition: var(--transition-base);
+}
+
+.screenshot-item:hover {
+  border-color: var(--accent-teal);
+  box-shadow: var(--shadow-md);
+}
+
+.screenshot-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  color: var(--text-primary);
+}
+
+.screenshot-image {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  margin-bottom: var(--space-md);
+  transition: var(--transition-base);
+}
+
+.screenshot-item:hover .screenshot-image {
+  border-color: var(--accent-teal);
+}
+
+.screenshot-caption {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   6. PROJECT LINKS
+   ========================================================================== */
+.project-links {
+  text-align: center;
+  margin: var(--space-xl) 0 var(--space-md);
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.925rem;
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  transition: var(--transition-base);
+}
+
+.github-link::before {
+  content: '📂';
+}
+
+.github-link:hover {
+  border-color: var(--accent-teal);
+  background: rgba(63, 185, 80, 0.1);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ==========================================================================
+   7. BACK BUTTON
+   ========================================================================== */
+.back-button-container {
+  text-align: center;
+  margin-top: var(--space-2xl);
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.925rem;
+  transition: var(--transition-base);
+  border: 1px solid var(--border-default);
+}
+
+.back-button:hover {
+  color: var(--text-primary);
+  border-color: var(--border-accent);
+  transform: translateX(-4px);
+}
+
+/* ==========================================================================
+   8. RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 768px) {
+  .project-main-title {
+    font-size: 1.5rem;
+  }
+
+  .section-heading {
+    font-size: 1.1rem;
+  }
+
+  .project-section {
+    padding: var(--space-lg);
+  }
+
+  .project-header {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .learning-list li {
+    font-size: 0.875rem;
+    padding: var(--space-sm) var(--space-md);
+  }
+}

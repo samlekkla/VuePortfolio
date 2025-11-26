@@ -2,31 +2,33 @@
   <div class="project-page">
     <!-- Projekt titel -->
     <div class="project-header">
-      <h1 class="project-main-title">Projekt 1: Vue.js Grundläggande</h1>
+      <h1 class="project-main-title">Projekt 1: Broadcast-applikation</h1>
     </div>
 
     <!-- Vad uppgiften gick ut på -->
     <section class="project-section">
       <h2 class="section-heading">Vad uppgiften gick ut på</h2>
       <p class="section-text">
-        I detta projekt skulle jag lära mig grunderna i Vue.js och bygga min första
-        interaktiva webbapplikation. Uppgiften gick ut på att skapa en enkel applikation
-        som kunde hantera användarinteraktioner, visa dynamiskt innehåll och använda
-        Vue:s reaktiva system. Jag arbetade med komponenter, data binding och event
-        handling för att skapa en fungerande applikation.
+        Detta projekt var en fullständig social media-applikation byggd med MVC-arkitektur, Entity Framework och SQL Database.
+        Broadcast-applikationen tillåter användare att skapa konton, posta meddelanden, följa andra användare, ladda upp bilder och 
+        interagera genom gilla-markeringar. Jag implementerade avancerade funktioner som användarautentisering, bilduppladdning, 
+        rekommendationssystem och felhantering. Projektet demonstrerar djup förståelse för fullstack-utveckling med .NET Core, 
+        databasdesign och användarupplevelse.
       </p>
     </section>
 
     <!-- Vad jag lärde mig -->
     <section class="project-section">
-      <h2 class="section-heading">Vad jag lärde mig</h2>
+      <h2 class="section-heading">Funktionalitet jag implementerade</h2>
       <ul class="learning-list">
-        <li>Hur man skapar Vue-komponenter och strukturerar ett projekt</li>
-        <li>Grunderna i Vue:s template syntax och data binding</li>
-        <li>Hur man hanterar events och användarinteraktioner</li>
-        <li>Arbeta med computed properties och methods</li>
-        <li>Styling av Vue-komponenter med scoped CSS</li>
-        <li>Hur man använder Vue Router för navigation</li>
+        <li>Avfölja användare - Möjlighet att sluta följa andra användare genom att modifiera PostListen-funktionen</li>
+        <li>Bilduppladdning - Funktionalitet för att ladda upp profilbilder och bilder till inlägg med .NET Core och Entity Framework</li>
+        <li>Unika användarnamn - Validering vid registrering med .Any()-metoden för att säkerställa unika användarnamn</li>
+        <li>Unik styling - Anpassad CSS och JavaScript för attraktiv och interaktiv design</li>
+        <li>Gilla-markeringar - System för att "gilla" broadcasts med räknare som visar antal gillningar per inlägg</li>
+        <li>Featured-sida - Sida som visar mest populära inlägg sorterade efter gilla-markeringar med .OrderBy() och .Take()</li>
+        <li>Rekommendera användare - Separat sida som föreslår användare att följa baserat på .Where()-filtrering</li>
+        <li>Felmeddelanden - Omfattande felhantering för tomma inlägg och upptagna användarnamn</li>
       </ul>
     </section>
 
@@ -34,47 +36,34 @@
     <section class="project-section">
       <h2 class="section-heading">Skärmdumpar</h2>
       <div class="screenshots-grid">
-        <!-- Skärmdump 1: Koden -->
+        <!-- Skärmdump 1: Broadcast-applikationen -->
         <div class="screenshot-item">
-          <h3 class="screenshot-title">Koden</h3>
+          <h3 class="screenshot-title">Broadcast-applikationen</h3>
           <img 
-            src="" 
-            alt="Skärmdump av koden från Projekt 1 - Lägg till din bild här" 
+            src="/images/Project1.png" 
+            alt="Skärmdump av Broadcast-applikationen" 
             class="screenshot-image"
+            loading="lazy"
           />
           <p class="screenshot-caption">
-            Här ser du koden för huvudkomponenten där jag implementerade
-            Vue:s reaktiva system och event handling.
-          </p>
-        </div>
-
-        <!-- Skärmdump 2: Resultatet -->
-        <div class="screenshot-item">
-          <h3 class="screenshot-title">Resultatet</h3>
-          <img 
-            src="" 
-            alt="Skärmdump av resultatet från Projekt 1 - Lägg till din bild här" 
-            class="screenshot-image"
-          />
-          <p class="screenshot-caption">
-            Detta är hur den färdiga applikationen ser ut när den körs i webbläsaren.
-          </p>
-        </div>
-
-        <!-- Skärmdump 3: Extra bild (valfritt) -->
-        <div class="screenshot-item">
-          <h3 class="screenshot-title">Funktionalitet</h3>
-          <img 
-            src="" 
-            alt="Skärmdump av funktionaliteten från Projekt 1 - Lägg till din bild här" 
-            class="screenshot-image"
-          />
-          <p class="screenshot-caption">
-            En bild som visar någon av de interaktiva funktionerna i applikationen.
+            Den kompletta Broadcast-applikationen med användarautentisering, 
+            inläggshantering, följar-system och gilla-funktionalitet.
           </p>
         </div>
       </div>
     </section>
+
+    <!-- GitHub länk -->
+    <div class="project-links">
+      <a
+        class="github-link"
+        href="https://github.com/samlekkla/BroadcastApp_MVC_EF"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Besök GitHub-repot för projektet →
+      </a>
+    </div>
 
     <!-- Tillbaka knapp -->
     <div class="back-button-container">
@@ -88,293 +77,6 @@
 </script>
 
 <style scoped>
-.project-page {
-  animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.project-header {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 24px;
-  padding: 3rem 2rem;
-  margin-bottom: 2.5rem;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.project-header::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  right: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(circle, rgba(102, 126, 234, 0.15) 0%, transparent 70%);
-  animation: rotate 15s linear infinite;
-}
-
-@keyframes rotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.project-main-title {
-  font-size: 3rem;
-  font-weight: 900;
-  background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.8) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  font-family: 'Space Grotesk', sans-serif;
-  letter-spacing: -1px;
-  position: relative;
-  z-index: 1;
-}
-
-.project-section {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 24px;
-  padding: 3rem 2.5rem;
-  margin-bottom: 2.5rem;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-}
-
-.section-heading {
-  font-size: 2rem;
-  font-weight: 800;
-  margin-bottom: 2rem;
-  background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.7) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  font-family: 'Space Grotesk', sans-serif;
-  border-bottom: 2px solid rgba(102, 126, 234, 0.5);
-  padding-bottom: 1rem;
-  position: relative;
-}
-
-.section-heading::after {
-  content: '';
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 100px;
-  height: 2px;
-  background: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
-  border-radius: 2px;
-}
-
-.section-text {
-  font-size: 1.15rem;
-  color: rgba(255, 255, 255, 0.85);
-  line-height: 1.9;
-  font-weight: 400;
-}
-
-.learning-list {
-  list-style: none;
-  padding: 0;
-}
-
-.learning-list li {
-  font-size: 1.1rem;
-  color: rgba(255, 255, 255, 0.9);
-  padding: 1.25rem 1.5rem;
-  margin-bottom: 1rem;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
-  backdrop-filter: blur(10px);
-  border-radius: 16px;
-  border-left: 4px solid rgba(102, 126, 234, 0.8);
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.learning-list li::before {
-  content: "✓ ";
-  color: rgba(102, 126, 234, 1);
-  font-weight: bold;
-  margin-right: 0.75rem;
-  font-size: 1.2rem;
-}
-
-.learning-list li:hover {
-  transform: translateX(8px);
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.3) 0%, rgba(118, 75, 162, 0.3) 100%);
-  border-left-color: rgba(102, 126, 234, 1);
-  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
-}
-
-.screenshots-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
-}
-
-.screenshot-item {
-  background: rgba(255, 255, 255, 0.06);
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
-  border-radius: 20px;
-  padding: 2rem;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.screenshot-item::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-  transition: left 0.5s;
-}
-
-.screenshot-item:hover::before {
-  left: 100%;
-}
-
-.screenshot-item:hover {
-  border-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
-  transform: translateY(-5px);
-}
-
-.screenshot-title {
-  font-size: 1.4rem;
-  font-weight: 700;
-  margin-bottom: 1.25rem;
-  background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.8) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  font-family: 'Space Grotesk', sans-serif;
-}
-
-.screenshot-image {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 16px;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
-  border: 2px dashed rgba(255, 255, 255, 0.3);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1.25rem;
-  transition: all 0.3s ease;
-}
-
-.screenshot-item:hover .screenshot-image {
-  border-color: rgba(255, 255, 255, 0.5);
-  transform: scale(1.02);
-}
-
-.screenshot-caption {
-  font-size: 1rem;
-  color: rgba(255, 255, 255, 0.75);
-  line-height: 1.7;
-  font-style: italic;
-  font-weight: 300;
-}
-
-.back-button-container {
-  text-align: center;
-  margin-top: 4rem;
-}
-
-.back-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.8) 50%, rgba(250, 147, 251, 0.8) 100%);
-  backdrop-filter: blur(10px);
-  color: white;
-  padding: 1.25rem 2.5rem;
-  border-radius: 16px;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 1.05rem;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  position: relative;
-  overflow: hidden;
-}
-
-.back-button::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-  transition: left 0.5s;
-}
-
-.back-button:hover::before {
-  left: 100%;
-}
-
-.back-button:hover {
-  transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.5);
-  background: linear-gradient(135deg, rgba(102, 126, 234, 1) 0%, rgba(118, 75, 162, 1) 50%, rgba(250, 147, 251, 1) 100%);
-}
-
-/* Responsiv design */
-@media (max-width: 768px) {
-  .project-main-title {
-    font-size: 2rem;
-  }
-
-  .section-heading {
-    font-size: 1.6rem;
-  }
-
-  .project-section {
-    padding: 2rem 1.5rem;
-  }
-
-  .project-header {
-    padding: 2rem 1.5rem;
-  }
-
-  .screenshots-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .screenshot-image {
-    height: 180px;
-  }
-}
+@import '../assets/styles/project1.css';
 </style>
 
